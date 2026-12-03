@@ -382,6 +382,52 @@ def load_metadata(csv_path: Path) -> Dict[str, List[str]]:
     return out
 
 
+def add_recovered_mc_names(metadata_map: Dict[str, List[str]], csv_path: Path) -> None:
+    native_names = {name for names in metadata_map.values() for name in names}
+    with csv_path.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            name = row["mc_texture_name"]
+            digest = row["ps2_dump_sha1"]
+            if name not in native_names:
+                raise ValueError(f"Unknown MC texture filename in {csv_path}: {name}")
+            if digest in metadata_map and name not in metadata_map[digest]:
+                raise ValueError(f"Recovered name conflicts with the MC catalog: {digest}, {name}")
+            metadata_map.setdefault(digest, [name])
+
+
+def load_recovered_ps2_names(csv_path: Path) -> Dict[Tuple[str, str], str]:
+    names = {}
+    with csv_path.open(encoding="utf-8-sig", newline="") as handle:
+        for row in csv.DictReader(handle):
+            key = (row["ps2_dump_sha1"], row["texture_strcode"])
+            stem = row["texture_name"]
+            if not stem or Path(stem).name != stem or ":" in stem or stem in (".", ".."):
+                raise ValueError(f"Invalid texture filename in {csv_path}: {stem!r}")
+            if names.setdefault(key, stem) != stem:
+                raise ValueError(f"Conflicting recovered names in {csv_path}: {key}")
+    return names
+
+
+def region_texture_names(region_folder: Path, mc_names: Dict[str, List[str]], ps2_names: Dict[Tuple[str, str], str]) -> Dict[str, List[str]]:
+    resolved = mc_names.copy()
+    for kind, hash_column in (("tri", "texture_sha1"), ("img", "sha1")):
+        path = region_folder / f"{region_folder.parent.name}_{region_folder.name}_{kind}_strcode_mappings.csv"
+        if not path.is_file():
+            continue
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            for row in csv.DictReader(handle):
+                digest = row[hash_column]
+                if digest in mc_names:
+                    continue
+                member = row["texture_strcode"] if kind == "tri" else Path(row["relative_path"]).stem
+                stem = ps2_names.get((digest, member))
+                if stem:
+                    names = resolved.setdefault(digest, [])
+                    if stem not in names:
+                        names.append(stem)
+    return resolved
+
+
 def load_dimensions_texture_names(csv_path: Path) -> Set[str]:
     out: Set[str] = set()
 
@@ -732,6 +778,8 @@ def main() -> int:
         raise RuntimeError("No valid region folders discovered.")
 
     metadata_map = load_metadata(METADATA_CSV)
+    add_recovered_mc_names(metadata_map, METADATA_CSV.with_name("mgs3_recovered_mc_names.csv"))
+    ps2_names = load_recovered_ps2_names(METADATA_CSV.with_name("mgs3_recovered_ps2_names.csv"))
     dimensions_texture_names = load_dimensions_texture_names(DIMENSIONS_CSV)
     strcode_texture_stems = load_strcode_texture_stems(STRCODE_MAPPING_CSV)
 
@@ -749,7 +797,7 @@ def main() -> int:
         logs, errors = process_region_folder(
             region_folder=region_folder,
             region_timestamp=region_timestamp,
-            metadata_map=metadata_map,
+            metadata_map=region_texture_names(region_folder, metadata_map, ps2_names),
             dimensions_texture_names=dimensions_texture_names,
             strcode_texture_stems=strcode_texture_stems,
             progress=progress,
