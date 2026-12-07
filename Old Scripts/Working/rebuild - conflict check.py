@@ -14,7 +14,7 @@ from typing import Dict, List, Optional, Set, Tuple
 # ==========================================================
 # CONFIG
 # ==========================================================
-DUMP_ROOT = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Subsistence\US\Need ident")
+DUMP_ROOT = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Subsistence\US\Need ident")
 FINAL_REBUILT_DIR = DUMP_ROOT / "Final Rebuilt"
 
 TEXTURE_MAP_CSV = Path(r"C:\Development\Git\MGS-Tri-Dumper\mgs3_texture_map.csv")

@@ -15,17 +15,17 @@ REQUIRED_COMPILATION_DATES = "Compilation Dates.csv"
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 
 METADATA_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
 )
 
 OUTPUT_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
 )
 
 BLASTLIST = {
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\HD Collection").resolve(),
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\todo").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\HD Collection").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\todo").resolve(),
 }
 
 PRINT_LOADS = True

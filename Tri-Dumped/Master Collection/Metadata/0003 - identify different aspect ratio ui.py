@@ -5,15 +5,15 @@ from pathlib import Path
 
 
 MANUAL_UI_TEXTURES_PATH = Path(
-    r"C:\Development\Git\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
+    r"F:\Mod_Dev\MGS3\Afevis-MGS3-Bugfix-Compilation\Texture Fixes\ps2 textures\manual_ui_textures.txt"
 )
 
 PS2_CSV_PATH = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
 )
 
 MC_CSV_PATH = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions.csv"
 )
 
 OUTPUT_REPORT_PATH = Path(__file__).resolve().with_name("ui_aspect_ratio_report.txt")

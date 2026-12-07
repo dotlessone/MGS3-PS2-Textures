@@ -21,7 +21,7 @@ OUTPUT_CSV = SCRIPT_DIR / "Metadata" / "mgs3_mc_tri_dumped_metadata.csv"
 ALPHA_ONLY_0_CSV = SCRIPT_DIR / "Metadata" / "alpha_only_0.csv"
 ALPHA_GT_128_CSV = SCRIPT_DIR / "Metadata" / "alpha_gt_128.csv"
 
-POST_SCRIPT = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\generate_tri_dates.py")
+POST_SCRIPT = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\generate_tri_dates.py")
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
 SHA1_BUFFER_SIZE = 8 * 1024 * 1024

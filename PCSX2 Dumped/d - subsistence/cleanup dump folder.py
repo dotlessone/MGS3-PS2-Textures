@@ -56,10 +56,10 @@ def set_random_1997_timestamp(path: Path) -> None:
 # ==========================================================
 # CONFIG
 # ==========================================================
-ROOT_DIR = Path(r"C:\Development\Git\MGS3-PS2-Textures\PCSX2 Dumped\d - subsistence")
+ROOT_DIR = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\PCSX2 Dumped\d - subsistence")
 
-MC_CSV = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv")
-PS2_CSV = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv")
+MC_CSV = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv")
+PS2_CSV = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv")
 
 MATCH_LOG_CSV = Path("matched_post_save_sha1s.csv")
 

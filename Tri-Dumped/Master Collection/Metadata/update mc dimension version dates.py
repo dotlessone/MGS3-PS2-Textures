@@ -9,7 +9,7 @@ from typing import Dict, List, Tuple
 SCRIPT_DIR = Path(__file__).resolve().parent
 
 VERSION_DATES_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
 )
 
 TARGET_CSVS = [

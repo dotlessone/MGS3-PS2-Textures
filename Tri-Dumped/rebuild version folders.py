@@ -20,21 +20,21 @@ MAX_WORKERS = max(4, os.cpu_count() or 4)
 SHA1_BUFFER_SIZE = 8 * 1024 * 1024
 
 METADATA_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
 )
 
 DIMENSIONS_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions.csv"
 )
 
 STRCODE_MAPPING_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv"
 )
 
 BLASTLIST = {
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\HD Collection").resolve(),
-    Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\todo").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\HD Collection").resolve(),
+    Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\todo").resolve(),
 }
 
 TEST_MODE = False

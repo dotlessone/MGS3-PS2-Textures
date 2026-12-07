@@ -9,9 +9,9 @@ from pathlib import Path
 from threading import Lock
 
 
-IMG_MAPPINGS_CSV = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_mappings.csv")
-IMG_STRCODE_MAPPINGS_CSV = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv")
-IMG_WORKING_ROOT = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\img working")
+IMG_MAPPINGS_CSV = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_mappings.csv")
+IMG_STRCODE_MAPPINGS_CSV = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv")
+IMG_WORKING_ROOT = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\img working")
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 

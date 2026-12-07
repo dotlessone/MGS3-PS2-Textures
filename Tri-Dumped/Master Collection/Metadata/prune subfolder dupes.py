@@ -12,8 +12,8 @@ from pathlib import Path
 # ==========================================================
 # CONFIG
 # ==========================================================
-EU_ROOT = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\FR")
-BASE_ROOT = Path(r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection")
+EU_ROOT = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\FR")
+BASE_ROOT = Path(r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection")
 
 DRY_RUN = False
 MAX_WORKERS = max(4, os.cpu_count() or 4)

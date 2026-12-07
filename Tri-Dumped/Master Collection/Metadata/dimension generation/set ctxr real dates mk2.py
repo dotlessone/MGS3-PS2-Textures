@@ -27,15 +27,15 @@ PC_NONPOW2_MATCH_LOG_FULL_RECURSIVE = SCRIPT_DIR / "pc_raw_dims_equal_ciel2_full
 
 # Optional external metadata
 VERSION_DATES_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_ps2_sha1_version_dates.csv"
 )
 
 MC_TRI_DUMPED_METADATA_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_tri_dumped_metadata.csv"
 )
 
 MANUAL_BP_REMADE_TXT = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_manually_identified_bp_remade.txt"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_manually_identified_bp_remade.txt"
 )
 
 MC_VERSION_DATES_CANDIDATES = [

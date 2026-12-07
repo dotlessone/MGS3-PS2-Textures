@@ -15,13 +15,13 @@ import sys
 # CONFIG
 # ==========================================================
 MAPPINGS_CSV = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_img_strcode_mappings.csv"
 )
 USA_ROOT = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\PCSX2 Dumped\Subsistence\USA"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\PCSX2 Dumped\Subsistence\USA"
 )
 MC_ROOT = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection"
 )
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)

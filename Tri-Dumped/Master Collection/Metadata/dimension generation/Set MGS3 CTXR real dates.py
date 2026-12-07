@@ -16,7 +16,7 @@ from typing import Dict, Iterable
 ROOT_DIR = Path(__file__).resolve().parent
 
 CSV_PATH = Path(
-    r"C:\Development\Git\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions_including_override_folders.csv"
+    r"F:\Mod_Dev\MGS3\MGS3-PS2-Textures\Tri-Dumped\Master Collection\Metadata\mgs3_mc_dimensions_including_override_folders.csv"
 )
 
 MAX_WORKERS = max(4, os.cpu_count() or 4)
